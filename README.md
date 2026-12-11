@@ -36,7 +36,7 @@ To begin my career in Data Analytics, apply my analytical and technical skills t
 
 ### 🤝 Let's Connect
 
-- **LinkedIn:**https://www.linkedin.com/in/vaishnavitawale/
+- **LinkedIn:** https://www.linkedin.com/in/vaishnavitawale/
 - **Email:** tawalevaishnavi9@gmail.com
 
 ---
